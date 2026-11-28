@@ -42,6 +42,17 @@ bool Tester::test() {
     }
   }
 
+  // | ------------ wait for the tracker to settle down ----------- |
+
+  {
+    auto [success, message] = waitForTrackerIdle(10.0);
+
+    if (!success) {
+      ROS_ERROR("[%s]: %s", ros::this_node::getName().c_str(), message.c_str());
+      return false;
+    }
+  }
+
   // | ---------------- prepare the path message ---------------- |
 
   mrs_msgs::Path path;
