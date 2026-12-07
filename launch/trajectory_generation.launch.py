@@ -168,6 +168,7 @@ def generate_launch_description():
             ("~/original_path_out", "~/original_path"),
             ("~/markers/original_out", "~/markers/original"),
             ("~/markers/final_out", "~/markers/final"),
+            ("~/errors", "errors"),
             # services in
             ("~/path_in", "~/path"),
             ("~/get_path_in", "~/get_path"),
