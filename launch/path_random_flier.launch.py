@@ -130,6 +130,8 @@ def generate_launch_description():
             # subscribers
             ("~/tracker_command_in", "control_manager/tracker_cmd"),
             ("~/control_manager_diag_in", "control_manager/diagnostics"),
+            # publishers
+            ("~/errors", "errors"),
             # services in
             ("~/activate_in", "~/activate"),
             # services out
